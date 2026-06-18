@@ -11,6 +11,38 @@ The point is that it is still recognisably a game.
 > Current release artefact: **32 KiB class**.
 > The GCC 9 BCJ+tight-stub build measured **32,701 bytes**, leaving **67 bytes** under the 32 KiB line.
 
+## Screenshots
+
+### Floor Biomes
+
+| Works | Hive |
+| --- | --- |
+| ![Works biome](screenshots/biome-works.png) | ![Hive biome](screenshots/biome-hive.png) |
+
+| Vessel | Mixed |
+| --- | --- |
+| ![Vessel biome](screenshots/biome-vessel.png) | ![Mixed biome](screenshots/biome-mixed.png) |
+
+### Enemies And Attacks
+
+| Crawler + Skitter | Spitters + Acid |
+| --- | --- |
+| ![Crawler and skitter enemies](screenshots/enemies-crawler-skitter.png) | ![Spitter acid attack](screenshots/enemies-spitters-acid.png) |
+
+| Brute + Bruiser |
+| --- |
+| ![Brute and bruiser attack](screenshots/enemies-brute-bruiser.png) |
+
+### Weapons
+
+| Pistol | Shotgun |
+| --- | --- |
+| ![Pistol](screenshots/weapon-pistol.png) | ![Shotgun](screenshots/weapon-shotgun.png) |
+
+| Rocket | Dynamite |
+| --- | --- |
+| ![Rocket launcher](screenshots/weapon-rocket.png) | ![Dynamite](screenshots/weapon-dynamite.png) |
+
 ## What It Is
 
 nervk is a single-C-file native Linux game with no asset files.
